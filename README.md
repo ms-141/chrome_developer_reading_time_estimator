@@ -1,0 +1,1 @@
+this extension is used to estimate reading time for any article on the google chrome developer website.
